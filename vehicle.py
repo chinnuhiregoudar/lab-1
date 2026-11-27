@@ -1,5 +1,6 @@
 vehicle = input("Enter vehicle type:")
 hours = int(input("Enter parking hours:"))
+vehicle_no = input("Enter vehicle number:")
 
 if vehicle == "Two":
     fee = hours * 20
@@ -15,5 +16,6 @@ else:
     print("Invalid vehicle type")
 
 print("Vehicle:", vehicle)
+print("Vehicle number:", vehicle_no)
 print("Parking hours:", hours)
 print("Parking fee:", fee)
